@@ -1,0 +1,28 @@
+# 環境変数・APIキー
+.env
+
+# Claude Code / IDE 設定
+.claude/
+.cursor/
+.agents/
+.playwright-mcp/
+skills-lock.json
+
+# MCP設定（ローカル固有）
+.mcp.json
+
+# スクリーンショット・一時ファイル
+*.png
+*.jpg
+*.jpeg
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db

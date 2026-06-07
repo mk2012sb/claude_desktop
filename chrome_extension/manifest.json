@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "AI ライティングツール",
+  "version": "1.0.0",
+  "description": "選択したテキストを右クリックでAIライティングツールに送ります",
+  "permissions": ["contextMenus"],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
